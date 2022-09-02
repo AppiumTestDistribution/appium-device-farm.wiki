@@ -1,5 +1,8 @@
 ### HUB:
 
+Hub is a server that accepts access requests from the WebDriver client, routing the W3C test commands to the remote drives on nodes. It takes instructions from the client and executes them remotely on the various nodes in parallel
+
+
 * System with real devices and simulators that need to be considered for test execution.
 * Create a hub-config.json or any other config file format that Appium supports. Refer [here](https://github.com/appium/appium/blob/master/packages/appium/docs/en/guides/config.md)
 
@@ -26,6 +29,8 @@ appium server -ka 800 --use-plugins=device-farm --config ./hub-config.json -pa /
 ```
 
 ### Node:
+
+Node is a remote machine that consists of devices and appium server running with device-farm active. It receives requests from the hub in the form of W3C test commands and executes them using WebDriver
 
 * System with real devices and simulators that need to be considered for test execution.
 * Create a node-config.json or any other config file format that Appium supports. Refer [here](https://github.com/appium/appium/blob/master/packages/appium/docs/en/guides/config.md)
