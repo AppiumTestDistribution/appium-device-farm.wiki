@@ -15,7 +15,7 @@ Hub is a server that accepts access requests from the WebDriver client, routing 
     "plugin": {
       "device-farm": {
         "platform": "both", //If both android and iOS devices/simulator/emulators needs to be considered
-        "remote": ["https://1.1.1.1:4723"] //Add the remote host and port the appium server running in node machine. 
+    
       }
     }
   }
@@ -42,12 +42,12 @@ Node is a remote machine that consists of devices and appium server running with
       "plugin": {
         "device-farm": {
           "platform": "android",
+          "hub": "https://1.1.1.1:4723" //Add the hub host and port the appium server running in node machine. 
         }
       }
     }
   }
 ```
-Note: `remote` attribute should not be present in node-config.
 
 * Run the Appium server with _appium-device-farm_ plugin enabled in the Node machine.
 
